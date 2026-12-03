@@ -32,8 +32,8 @@ The Community Research Grant program is generously supported by <a href="https:/
 
 <div class="between_images">
 <figure>
-  <img src="{{site.urlimg}}20221019_nisenan-visit.jpg" alt="Richenda Ervin and Jonathan Geary (Shingle Springs) consulting the Hans Jørgen Uldall Papers on the Nisenan Language (October 2022)" style="width:400px;"/>
-  <figcaption class="caption">Richenda Ervin and Jonathan Geary (Shingle Springs) consulting the Hans Jørgen Uldall Papers on the Nisenan Language (October 2022)</figcaption>
+  <img src="{{site.urlimg}}IMG_8429_cropped.jpg" alt="Wuksachi community research visit led by Johnny Sartuche (second from left) with CLA manager Zachary O'Hagan (right) (May 2025)" style="width:400px;"/>
+  <figcaption class="caption">Wuksachi community research visit led by Johnny Sartuche (second from left) with CLA manager Zachary O'Hagan (right) (May 2025)</figcaption>
 </figure>
 </div>
 
